@@ -10,7 +10,7 @@ Tema para VS Code com as cores da bandeira do Brasil, em duas variantes (escura 
 
 ## Instalação
 
-Pré-requisitos: VS Code **1.72** ou superior (`engines.vscode`) e Node.js **22** (`.nvmrc`) para gerar o pacote.
+Pré-requisitos: VS Code **1.72** ou superior (`engines.vscode`) e Node.js **26.13** (`.nvmrc`) para gerar o pacote.
 
 ```bash
 git clone https://github.com/juninmd/patriota-vscode-theme.git
