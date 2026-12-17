@@ -114,11 +114,11 @@
     "publish:ovsx": "npx ovsx publish"
   },
   "devDependencies": {
-    "@semantic-release/changelog": "^7.0.0",
-    "@semantic-release/exec": "^7.1.0",
-    "@semantic-release/git": "^11.0.1",
-    "@vscode/vsce": "^4.1.0",
-    "semantic-release": "^25.0.9"
+    "@semantic-release/changelog": "^8.0.0",
+    "@semantic-release/exec": "^8.0.0",
+    "@semantic-release/git": "^12.0.0",
+    "@vscode/vsce": "^4.1.1",
+    "semantic-release": "^26.0.2"
   },
   "main": "./src/extension.js",
   "activationEvents": [
