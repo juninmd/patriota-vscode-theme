@@ -17,7 +17,7 @@ git clone https://github.com/juninmd/patriota-vscode-theme.git
 cd patriota-vscode-theme
 npm ci
 npm run package
-code --install-extension patriota-1.7.5.vsix
+code --install-extension patriota-*.vsix
 ```
 
 O VSIX é o caminho de instalação documentado aqui. O script `scripts/publish.sh` publica o pacote quando `VSCE_PAT` e/ou `OVSX_PAT` estiverem definidos (veja [PUBLISHING.md](PUBLISHING.md)). Para desenvolver o tema, abra a pasta no VS Code e pressione **F5**.
@@ -80,7 +80,7 @@ O tema requer VS Code **1.72+**. O realce semântico só aparece quando o langua
 - **Realce semântico**: 22 entradas em `semanticTokenColors` para classes, funções, métodos, namespaces, parâmetros e variáveis.
 - **Ícones de símbolos**: cores para os símbolos da outline e do breadcrumb.
 
-O tema claro é gerado a partir do escuro por `scripts/build_light.py`; os dois arquivos finais ficam em `themes/patriota-color-theme.json` e `themes/patriota-light-color-theme.json`.
+O tema claro é gerado por `scripts/build_light.py`, que mantém a paleta clara em paralelo à escura; os dois arquivos finais ficam em `themes/patriota-color-theme.json` e `themes/patriota-light-color-theme.json`.
 
 ## Bandeirinha, o pet
 
@@ -155,9 +155,9 @@ O `src/extension.js` registra a view Webview, injeta uma CSP com nonce, escuta m
 |---|---|
 | `validate.yml` | Instala Python e `pytest`, depois o gate de validação de PR |
 | `release.yml` | `npm run validate`, `npm test` e `semantic-release` em push para `master` |
+| `pages.yml` | Publica o redirecionamento no GitHub Pages em push para `master` |
 | `sast.yml` | Análise estática via workflow reutilizável (relatório, não bloqueia) |
 | `security.yml` | Varredura de segredos (Gitleaks) em push |
-| `dependabot-auto-merge.yml` | Auto-merge de PRs do Dependabot quando os checks passam |
 
 O versionamento é automático por Conventional Commits; a publicação nas lojas depende dos secrets `VSCE_PAT` e `OVSX_PAT`.
 
@@ -179,7 +179,7 @@ O versionamento é automático por Conventional Commits; a publicação nas loja
 - **Só no painel inferior.** O pet não flutua sobre o editor nem aparece em outras áreas do workbench.
 - **Sem atalho de teclado.** Os dois comandos do pet não têm `keybindings` padrão.
 - **A publicação não está no repositório.** O VSIX é gerado localmente; os scripts de loja exigem tokens que não acompanham o código.
-- **Tema claro é derivado.** Alterações no escuro precisam ser refletidas no gerador (`build_light.py`) para não divergirem.
+- **Tema claro tem paleta própria no gerador.** Alterações no escuro precisam ser refletidas em `scripts/build_light.py` para não divergirem.
 
 ## Links
 
