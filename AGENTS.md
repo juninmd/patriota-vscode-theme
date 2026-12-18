@@ -15,7 +15,7 @@ validated by Python scripts. The theme JSON is the product; the light variant is
 ```sh
 npm ci                                 # Node dependencies (package-lock.json)
 npm run validate                       # python3 scripts/validate_theme.py: colors and contrast
-npm test                               # python -m pytest tests (39 tests)
+npm test                               # python -m pytest tests
 python3 scripts/build_light.py         # regenerates themes/patriota-light-color-theme.json
 python generate_preview.py             # visual preview of the theme
 npm run package                        # vsce package
@@ -49,7 +49,7 @@ npm run screenshots                    # needs code-server on PATH (or CODE_SERV
 
 ## Gotchas
 
-- Do not hand-edit `themes/patriota-light-color-theme.json`. Change the dark theme and run `python3 scripts/build_light.py`.
+- Do not hand-edit `themes/patriota-light-color-theme.json`. Edit `scripts/build_light.py` and run it; the test suite checks the generated file matches.
 - Do not version by hand. Releases come from Conventional Commit titles through `semantic-release`.
 - Three files are over the 150-line rule today: `README.md` (192), `generate_preview.py` (267) and `scripts/validate_theme.py` (169).
 - `npm test` needs `pytest` installed for the Python in use; CI installs it in `validate.yml`.
