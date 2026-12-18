@@ -20,7 +20,7 @@ COLORS = {
     "editorIndentGuide.background1": "#0b1c3d1a", "editorIndentGuide.activeBackground1": VERDE,
     "editorGutter.background": BRANCO, "editorGutter.addedBackground": VERDE,
     "editorGutter.modifiedBackground": "#e6b800", "editorGutter.deletedBackground": "#d32f2f",
-    "editorError.foreground": "#d32f2f", "editorWarning.foreground": "#b36b00",
+    "editorError.foreground": "#d32f2f", "editorWarning.foreground": "#9a5c00",
     "editorGhostText.foreground": "#0b1c3d66", "editorWidget.background": BRANCO,
     "editorWidget.border": "#002776aa", "editorSuggestWidget.selectedBackground": "#ffdf0066",
     "editorSuggestWidget.highlightForeground": VERDE_ESC, "editorHoverWidget.border": AZUL,
@@ -58,9 +58,9 @@ COLORS = {
     "terminal.background": BRANCO, "terminal.foreground": TEXTO,
     "terminal.ansiGreen": VERDE_ESC, "terminal.ansiYellow": OURO, "terminal.ansiBlue": AZUL,
     "terminal.ansiRed": "#d32f2f", "terminal.ansiMagenta": "#7a3ea8", "terminal.ansiCyan": "#005f99",
-    "gitDecoration.modifiedResourceForeground": OURO, "gitDecoration.addedResourceForeground": VERDE_ESC,
+    "gitDecoration.modifiedResourceForeground": "#7a5c00", "gitDecoration.addedResourceForeground": VERDE_ESC,
     "gitDecoration.untrackedResourceForeground": VERDE_ESC,
-    "gitDecoration.deletedResourceForeground": "#d32f2f",
+    "gitDecoration.deletedResourceForeground": "#c62828",
     "chat.requestBackground": "#e6eeff", "chat.slashCommandBackground": "#007a2e",
     "chat.slashCommandForeground": BRANCO, "inlineChat.background": BRANCO, "inlineChat.border": VERDE,
     "minimap.background": BRANCO, "minimap.selectionHighlight": "#ffdf00aa",
@@ -93,12 +93,15 @@ TOKENS = [
     tok("Invalid", ["invalid"], "#d32f2f", "underline"),
 ]
 
+def build_theme():
+    return {"name": "patriota claro", "type": "light", "colors": COLORS,
+            "semanticHighlighting": True, "tokenColors": TOKENS}
+
 def main():
-    theme = {"name": "patriota claro", "type": "light", "colors": COLORS,
-             "semanticHighlighting": True, "tokenColors": TOKENS}
-    path = os.path.join("themes", "patriota-light-color-theme.json")
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    path = os.path.join(root, "themes", "patriota-light-color-theme.json")
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(theme, f, indent="\t", ensure_ascii=False)
+        json.dump(build_theme(), f, indent="\t", ensure_ascii=False)
         f.write("\n")
     print(f"Gerado {path}")
 
