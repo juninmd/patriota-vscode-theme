@@ -1,5 +1,11 @@
 # Change Log
 
+## [1.8.2](https://github.com/juninmd/patriota-vscode-theme/compare/v1.8.1...v1.8.2) (2026-12-18)
+
+### Performance Improvements
+
+* **pet:** stop rAF under reduced motion and sync docs ([#64](https://github.com/juninmd/patriota-vscode-theme/issues/64)) ([56d5630](https://github.com/juninmd/patriota-vscode-theme/commit/56d5630b6cb7a5fb727aaf23e0488103a209f4d2))
+
 ## [1.8.1](https://github.com/juninmd/patriota-vscode-theme/compare/v1.8.0...v1.8.1) (2026-11-20)
 
 
