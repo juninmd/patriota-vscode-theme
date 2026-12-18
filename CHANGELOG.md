@@ -1,5 +1,11 @@
 # Change Log
 
+## [1.8.3](https://github.com/juninmd/patriota-vscode-theme/compare/v1.8.2...v1.8.3) (2026-12-18)
+
+### Bug Fixes
+
+* **theme:** fix workbench contrast failures ([#63](https://github.com/juninmd/patriota-vscode-theme/issues/63)) ([084b1c7](https://github.com/juninmd/patriota-vscode-theme/commit/084b1c795d9df32c860506a0ca5df6dcc5494311)), references [#009c3b](https://github.com/juninmd/patriota-vscode-theme/issues/009c3b) [#007a2e](https://github.com/juninmd/patriota-vscode-theme/issues/007a2e) [#006b28](https://github.com/juninmd/patriota-vscode-theme/issues/006b28) [#ff6b6b](https://github.com/juninmd/patriota-vscode-theme/issues/ff6b6b)
+
 ## [1.8.2](https://github.com/juninmd/patriota-vscode-theme/compare/v1.8.1...v1.8.2) (2026-12-18)
 
 ### Performance Improvements
