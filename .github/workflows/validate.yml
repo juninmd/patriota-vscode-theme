@@ -21,5 +21,4 @@ jobs:
       contents: read
     uses: juninmd/base-actions/.github/workflows/reusable-validate.yml@main
     with:
-      python-version: "3.12"
       test-script: validate
