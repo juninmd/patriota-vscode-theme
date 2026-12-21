@@ -153,11 +153,12 @@ O `src/extension.js` registra a view Webview, injeta uma CSP com nonce, escuta m
 
 | Workflow | O que roda |
 |---|---|
-| `validate.yml` | Instala Python e `pytest`, depois o gate de validação de PR |
+| `validate.yml` | Gate de validação de PR via `reusable-validate` (`npm run validate` e `pytest`) |
 | `release.yml` | `npm run validate`, `npm test` e `semantic-release` em push para `master` |
 | `pages.yml` | Publica o redirecionamento no GitHub Pages em push para `master` |
 | `sast.yml` | Análise estática via workflow reutilizável (relatório, não bloqueia) |
 | `security.yml` | Varredura de segredos (Gitleaks) em push |
+| `comments-scan.yml` | Varredura de segredos em issues, PRs, reviews e comentários (eventos + dispatch manual) |
 
 O versionamento é automático por Conventional Commits; a publicação nas lojas depende dos secrets `VSCE_PAT` e `OVSX_PAT`.
 
