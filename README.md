@@ -162,18 +162,6 @@ O `src/extension.js` registra a view Webview, injeta uma CSP com nonce, escuta m
 
 O versionamento é automático por Conventional Commits; a publicação nas lojas depende dos secrets `VSCE_PAT` e `OVSX_PAT`.
 
-## Imagens
-
-> [!NOTE]
-> **Mockups ilustrativos.** As telas abaixo foram geradas em HTML com dados fictícios (Playwright) e não são capturas de uma instalação real.
-
-<p align="center">
-  <img src="docs/readme/dark.png" alt="Patriota Dark — mockup ilustrativo com dados fictícios" width="100%">
-  <br>
-  <sub>Patriota Dark — dados fictícios.</sub>
-</p>
-
-
 ## Limitações
 
 - **O pet não substitui o mascote do Copilot.** O Copilot não expõe API para trocar o mascote, e uma extensão não altera outra; a Bandeirinha é um pet próprio, na view da extensão.
