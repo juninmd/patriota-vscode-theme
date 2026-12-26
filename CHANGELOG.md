@@ -1,5 +1,11 @@
 # Change Log
 
+## [1.8.4](https://github.com/juninmd/patriota-vscode-theme/compare/v1.8.3...v1.8.4) (2026-12-26)
+
+### Bug Fixes
+
+* **theme:** make the selected autocomplete suggestion readable ([#66](https://github.com/juninmd/patriota-vscode-theme/issues/66)) ([2be5281](https://github.com/juninmd/patriota-vscode-theme/commit/2be5281a66a89ed47bdbeb1f6289713b256d296b))
+
 ## [1.8.3](https://github.com/juninmd/patriota-vscode-theme/compare/v1.8.2...v1.8.3) (2026-12-18)
 
 ### Bug Fixes
